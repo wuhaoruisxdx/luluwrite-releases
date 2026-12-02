@@ -1,0 +1,19 @@
+{
+  "version": "0.2.4",
+  "notes": "桌面版新增应用内更新。打开「工作区设置 → 通用 → 检查更新」即可查看新版。更新包下载并通过签名验证后，你可以选择保存稿件并重启安装。\n\n使用 0.2.3 或更早版本时，请先手动安装本版。macOS 下载通用 DMG，Windows x64 下载 EXE。用原来的系统账户打开即可继续使用本机作品库。",
+  "pub_date": "2026-12-02T06:23:43.804Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/wuhaoruisxdx/luluwrite-releases/releases/download/v0.2.4/LuluWrite_0.2.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSGJuRzFiYmZRa2lBNjBTNlJNY2xaZFdxbVdhVVZSbnFLcjVVK0Q4eFYxLzhmNm9pQ1lERUhndi9BYi96aDVmMERHMUQ2K2dUMWR5ZDQyZHk1Z2RWUDRuNzJLd0thRVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkyNjA4CWZpbGU6THVsdVdyaXRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNAo0NHBESW9ybmxJNnVkRUZTR0p2SWtncmdGZitDWUk4eEt0THc2UmRCK3A3Tjd4WlpzbE5ucG43RFJLMVVUc1dYcVJlUlRVVnpHQjlvbWFCODd5cGpCQT09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/wuhaoruisxdx/luluwrite-releases/releases/download/v0.2.4/LuluWrite_0.2.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSGJuRzFiYmZRa2lBNjBTNlJNY2xaZFdxbVdhVVZSbnFLcjVVK0Q4eFYxLzhmNm9pQ1lERUhndi9BYi96aDVmMERHMUQ2K2dUMWR5ZDQyZHk1Z2RWUDRuNzJLd0thRVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkyNjA4CWZpbGU6THVsdVdyaXRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNAo0NHBESW9ybmxJNnVkRUZTR0p2SWtncmdGZitDWUk4eEt0THc2UmRCK3A3Tjd4WlpzbE5ucG43RFJLMVVUc1dYcVJlUlRVVnpHQjlvbWFCODd5cGpCQT09Cg=="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/wuhaoruisxdx/luluwrite-releases/releases/download/v0.2.4/LuluWrite_0.2.4_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSGJuRzFiYmZRa2lRWEJHMnJFS2p1RnZjS0NuWjhiYW9sUm9SL3pYVllzWGVOUWI0UXRkb3dIOURSdGhUbFhlcThNQklMRTZJNmJjdXVqU0FoUGNFNHJiSUsrRHBQS2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkyNTI0CWZpbGU6THVsdVdyaXRlXzAuMi40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNAo5RlM5WVhzSmxjaHh2QjlZbU5NcjRLcHVCYllPSVRlMzNCQXhGYnhmUnFHUVpwdGFLcndsNmt3bGVQZEJ5SGN1bGJITkw5anNDblpWanppS1d1R2FBUT09Cg=="
+    }
+  }
+}
