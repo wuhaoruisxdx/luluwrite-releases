@@ -1,0 +1,19 @@
+{
+  "version": "0.2.6",
+  "notes": "本版更新了小说写作和大纲编辑。\n\n- 小说正文和大纲使用与剧本相同的纸张纹理。大纲工具栏悬浮在纸张上方，滚动时仍可直接设置标题、引用、加粗和斜体。\n- 点击最左侧「写作」下方的书本图标，可打开全局大纲独立编辑页。章纲看板左侧的 ALL 卡片也会打开同一份大纲。\n- 章纲看板采用票根式卡片，每张章节卡片展示该章的大纲。点击即可编辑，也可以拖动卡片调整章节顺序。\n- 修复了小说编辑器中中文斜体的显示，以及选中文字后设置和取消高亮的问题。\n- 小说工作区移除了「故事圣经」和独立的「画布」页面。人物关系图谱仍可从「人物」进入。\n\n使用 0.2.4 或 0.2.5 的作者可在「工作区设置 → 通用 → 检查更新」中升级。首次安装时，Mac 请选择通用 DMG，Windows x64 请选择 EXE。",
+  "pub_date": "2026-12-02T14:11:13.301Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/wuhaoruisxdx/luluwrite-releases/releases/download/v0.2.6/LuluWrite_0.2.6_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSGJuRzFiYmZRa3RsZW50MnpCQXQ2TW83T3NQQUVxdHlFTWhkZkJlcS9CdWdCZER3M0tvYWZvYTg1clhzV2oyT1dOZ1I0ZzROTUMvZ0sxNzlESXdVMGZTWkZlZHo0aFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIwNTUwCWZpbGU6THVsdVdyaXRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNgp3Wkp4b3MrYi9XWmMwSk1hQTc5b3hHRUZSK2NkVFJlNVdqeGhNczd6c2hnNjMxYlUyMk1LZnViVFA0QmU5eFBnZ0pCcUNiOWRrb0V0TlFFeUdJTHRCdz09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/wuhaoruisxdx/luluwrite-releases/releases/download/v0.2.6/LuluWrite_0.2.6_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSGJuRzFiYmZRa3RsZW50MnpCQXQ2TW83T3NQQUVxdHlFTWhkZkJlcS9CdWdCZER3M0tvYWZvYTg1clhzV2oyT1dOZ1I0ZzROTUMvZ0sxNzlESXdVMGZTWkZlZHo0aFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIwNTUwCWZpbGU6THVsdVdyaXRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNgp3Wkp4b3MrYi9XWmMwSk1hQTc5b3hHRUZSK2NkVFJlNVdqeGhNczd6c2hnNjMxYlUyMk1LZnViVFA0QmU5eFBnZ0pCcUNiOWRrb0V0TlFFeUdJTHRCdz09Cg=="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/wuhaoruisxdx/luluwrite-releases/releases/download/v0.2.6/LuluWrite_0.2.6_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSGJuRzFiYmZRa3FodGQwK1E4eW4wNk5wbkVpQ2s1VFpnYU1VS25wY1BvSW1ZQkJadjduVjgrK3p4ZXdnNU1qNjFjMWpweHY0ZUVYbGJ1elBZRkNiY1VNQUlJcjVmL3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIwNjY0CWZpbGU6THVsdVdyaXRlXzAuMi42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNgo3U3BVa1RDaWR3cGlJRUdVcWo2bDcyS3BNNExWZ3ViV2xyNzNqcFZBeHFEd2Zucld0a0hHSTVKL3VuSDRTOEZRY0ladWd1azE1Q0txMXc2OENMbFhBQT09Cg=="
+    }
+  }
+}
