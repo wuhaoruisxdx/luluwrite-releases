@@ -1,0 +1,49 @@
+name: Verify and publish signed desktop installers
+on:
+  push:
+    branches: ['upload/v*']
+permissions:
+  contents: write
+concurrency:
+  group: desktop-release
+  cancel-in-progress: false
+jobs:
+  verify-and-publish:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+          persist-credentials: false
+      - name: Verify staged files
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd assets
+          sha256sum -c SHA256SUMS
+          version=$(jq -er .version latest.json)
+          [[ "$GITHUB_REF_NAME" == "upload/v$version" ]]
+      - name: Install and launch on Windows x64
+        shell: pwsh
+        run: |
+          $version = (Get-Content assets/latest.json -Raw | ConvertFrom-Json).version
+          $setup = Resolve-Path "assets/LuluWrite_${version}_x64-setup.exe"
+          $dest = Join-Path $env:RUNNER_TEMP "LuluWrite-smoke"
+          $install = Start-Process $setup -ArgumentList "/S","/D=$dest" -Wait -PassThru
+          if ($install.ExitCode -ne 0) { throw "Installer exited with $($install.ExitCode)" }
+          $env:LULU_DESKTOP_DATA_DIR = Join-Path $env:RUNNER_TEMP "smoke-library"
+          $app = Start-Process (Join-Path $dest "luluwrite.exe") -PassThru
+          try {
+            $db = Join-Path $env:LULU_DESKTOP_DATA_DIR "library.sqlite3"
+            for ($i = 0; $i -lt 60 -and !(Test-Path $db); $i++) {
+              if ($app.HasExited) { throw "Application exited before initializing library" }
+              Start-Sleep -Seconds 1
+            }
+            if (!(Test-Path $db)) { throw "Installed app did not open its library" }
+          } finally { if (!$app.HasExited) { Stop-Process -Id $app.Id } }
+      - name: Publish verified release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/publish-release.sh assets

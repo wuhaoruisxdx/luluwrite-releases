@@ -1,0 +1,6 @@
+assets/*.dmg filter=lfs diff=lfs merge=lfs -text
+assets/*.exe filter=lfs diff=lfs merge=lfs -text
+assets/*.tar.gz filter=lfs diff=lfs merge=lfs -text
+assets/*.sig -text
+assets/latest.json -text
+assets/SHA256SUMS -text
