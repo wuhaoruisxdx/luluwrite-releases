@@ -1,0 +1,19 @@
+{
+  "version": "0.2.5",
+  "notes": "本版更新了写作页右上角的「导出」。\n\n- 剧本可以多选剧集，把正文、大纲、场次和选角表等内容合并为 PDF、Word 或 TXT。单独导出剧本正文时，也可以选择 Final Draft（FDX）。\n- 小说默认选中全部章节，可以调整封面、章节标题和分页。PDF 可添加纸张纹理、页码和自定义水印。\n- 中文 PDF 支持离线生成。小说封面单独成页，正文从第 1 页开始编号。\n\n使用 0.2.4 的作者可以在「工作区设置 → 通用 → 检查更新」中升级。首次安装或使用更早版本时，macOS 请选择通用 DMG，Windows x64 请选择 EXE。",
+  "pub_date": "2026-12-02T07:54:06.963Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/wuhaoruisxdx/luluwrite-releases/releases/download/v0.2.5/LuluWrite_0.2.5_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSGJuRzFiYmZRa3NPa1VzdzlVSHllMTNFNytqSjViVEYxWHBjejZxWkE3dGhhcXBjZXpDT3RmYkJ5YW5JVXF3Y3BVT1hwdHQwZ1d5K0Q3bDU1cDM4VW41TlpFRHZFSHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk3OTU1CWZpbGU6THVsdVdyaXRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNQpyR05YQzRyM3VlOGhMZXVYZUJvYUx4TGZmamwyRlZ1SDZrZ1BLT2t6dHNMdHI0L3RqckgxSFlkVTRldjUvZU5HQmJtUlNxNCs1TkJkckNxSDM0SGNCZz09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/wuhaoruisxdx/luluwrite-releases/releases/download/v0.2.5/LuluWrite_0.2.5_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSGJuRzFiYmZRa3NPa1VzdzlVSHllMTNFNytqSjViVEYxWHBjejZxWkE3dGhhcXBjZXpDT3RmYkJ5YW5JVXF3Y3BVT1hwdHQwZ1d5K0Q3bDU1cDM4VW41TlpFRHZFSHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk3OTU1CWZpbGU6THVsdVdyaXRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNQpyR05YQzRyM3VlOGhMZXVYZUJvYUx4TGZmamwyRlZ1SDZrZ1BLT2t6dHNMdHI0L3RqckgxSFlkVTRldjUvZU5HQmJtUlNxNCs1TkJkckNxSDM0SGNCZz09Cg=="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/wuhaoruisxdx/luluwrite-releases/releases/download/v0.2.5/LuluWrite_0.2.5_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSGJuRzFiYmZRa2pDUlRzVXJ5NnUydUswMndOKzFtdWNHU2dBbGFRNmpiWE5qVm1hSm56SHM5QzAzYVVXSXdpSldydXRMN3E4cWFWK1hpN1JXaS9iNzFTMlFqWUJMendBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk4MDQyCWZpbGU6THVsdVdyaXRlXzAuMi41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNQpOaXprYUZWRklqRzlES0tNRGZDV2V1eEtBcmV4OHRTWlNvMndRWEFuV3FGLzVEMDArTUtkSjk3alI1dm5CUUYvSSt1NVB1N0lHQ0xYWFliUnRTQ0ZCQT09Cg=="
+    }
+  }
+}
