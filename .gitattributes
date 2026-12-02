@@ -4,3 +4,4 @@ assets/*.tar.gz filter=lfs diff=lfs merge=lfs -text
 assets/*.sig -text
 assets/latest.json -text
 assets/SHA256SUMS -text
+*.sh text eol=lf
