@@ -1,0 +1,19 @@
+{
+  "version": "0.2.7",
+  "notes": "本版更新了创作台和作品库，新增全文检索、专注写作和写作进度面板。\n\n- 作品库可以收藏作品，按书名、章名或正文搜索。再次打开作品时，会回到上次写作的章节或剧集。\n- 支持导入 TXT、Markdown、Fountain 和 FDX 文稿。导入小说时可预览拆章结果，导入剧本时可同时创建人物和地点档案。\n- 在编辑器中按 ⌘ K（Windows 用 Ctrl K）可查找正文、标题和大纲。进入专注模式后，可以查看本次写作时长和净增字数。\n- 写小说时，可在人物关系图谱中校对对白的说话人。写剧本时，可按幕或按集组织正文，在分镜板里按原文拆镜、调整顺序并导出镜头表。\n- 恢复项目存档前会保留当前稿。「备份完整项目」可一并保存项目存档、对话和相关的本机缓存媒体。\n- 启用「同步到本章」后，关闭协作弹窗仍可接收共享稿。修改本地正文时，同步会自动暂停。\n- 修复了 Mac 启动时窗口超出屏幕可用区域的问题。\n\n使用 0.2.4 至 0.2.6 的作者可在「工作区设置 → 通用 → 检查更新」中升级。首次安装或使用更早版本时，Mac 请选择通用 DMG，Windows x64 请选择 EXE。\n\n使用自建团队服务时，请同步升级服务端，以支持占位场号和在线成员查询。",
+  "pub_date": "2026-12-14T14:36:01.146Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/wuhaoruisxdx/luluwrite-releases/releases/download/v0.2.7/LuluWrite_0.2.7_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSGJuRzFiYmZRa2w3bnltWHhVazZ3RHJ0UzZQajlIT0xKa3pmem54bmJWMEswQmI1b09SL0RIYUdKejBCOFFXck5rK2VYVDA0dEtseVpSZFdIcjVxRkdlYXBKU1g5YXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU4ODAyCWZpbGU6THVsdVdyaXRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNwp2Y0U4UXhOU0l1L1JqZmVLNzA0c1QyYm1jR2t6anlDeG4vbllLem9RQ3ZPbUlUL24xeUdWYWpzMXBIekY1U0xWYnJuZjVmZTBWQTcyeWQ3Vmh2a3FEZz09Cg=="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/wuhaoruisxdx/luluwrite-releases/releases/download/v0.2.7/LuluWrite_0.2.7_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSGJuRzFiYmZRa2w3bnltWHhVazZ3RHJ0UzZQajlIT0xKa3pmem54bmJWMEswQmI1b09SL0RIYUdKejBCOFFXck5rK2VYVDA0dEtseVpSZFdIcjVxRkdlYXBKU1g5YXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU4ODAyCWZpbGU6THVsdVdyaXRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNwp2Y0U4UXhOU0l1L1JqZmVLNzA0c1QyYm1jR2t6anlDeG4vbllLem9RQ3ZPbUlUL24xeUdWYWpzMXBIekY1U0xWYnJuZjVmZTBWQTcyeWQ3Vmh2a3FEZz09Cg=="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/wuhaoruisxdx/luluwrite-releases/releases/download/v0.2.7/LuluWrite_0.2.7_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSGJuRzFiYmZRa2c0UmxQbzU4a2xJbHBWTy9YR2V0OFd2cGVyU0tsb1BWWUoza3E0VUMxUksvUzNzTVFqZ2srRnhRN2lFTXB4cFZIMThqK05JeFg4Tjd2TFg1b21uYVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU4OTU3CWZpbGU6THVsdVdyaXRlXzAuMi43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNwpSU284NnJKT2d3VFRPVG5JdHljNmhJZGpJWWVDeXVMdWV6M09YU05lQzhCZ2VRc1ZwVU43czR6aVI0Y1Q1dnJxWnJ6czJCUkY3ZldqdDQ5R2ZLRDdCdz09Cg=="
+    }
+  }
+}
